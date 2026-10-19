@@ -7,7 +7,7 @@ This guide walks you through generating viral 9:16 short videos using the Auto-C
 ## 🎬 Generating Your First Clip
 
 ### 1. Ingest Your Video
-Open **`http://127.0.0.1:8000/`** in your browser:
+Open **`http://127.0.0.1:6400/`** in your browser:
 - **YouTube Link**: Paste any valid public YouTube URL into the input field. The built-in downloader will retrieve the video stream and extract dialogue subtitles automatically.
 - **Local File Upload**: Switch to the **Upload File** tab and drop any video file (`.mp4`, `.mov`, `.mkv`, `.webm`, or `.avi`).
 

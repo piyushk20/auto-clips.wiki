@@ -75,10 +75,10 @@ Start the web application studio:
 
 ```bash
 cd videoshorts
-& ".\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+& ".\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 6400
 ```
 
 Once started, open your web browser and visit:
-👉 **`http://127.0.0.1:8000/`**
+👉 **`http://127.0.0.1:6400/`**
 
 You should see the green **"AutoClip Engine Ready"** health badge indicating all components are connected.
